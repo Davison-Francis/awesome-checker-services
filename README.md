@@ -99,6 +99,7 @@ List of links to the various checkers out there on the web for sites, domains, s
 | https://verify-email.org | Verify if an email address and the mailbox behind it exists. | Free and paid plans |
 | https://www.verifyemailaddress.org | Another email address checker. | Free and paid plans |
 | https://tools.verifyemailaddress.io | Test if an email address exists. Also provides an API for developers. | Free and paid plans |
+| https://min8t.com/free-tools/domain-health-check | Full SPF/DKIM/DMARC/MTA-STS/BIMI/TLS-RPT audit in one report. | Free |
 
 ## Mail Testing ✉️
 
